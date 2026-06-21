@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Justus Benard | Urban Planner & GIS Analyst | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg { 
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(20, 184, 166, 0.1)), 
+                  url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .gradient-text { background: linear-gradient(135deg, #14B8A6, #06B6D4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(20, 184, 166, 0.2); }
+    .btn-primary { background: linear-gradient(135deg, #FF6B35, #FF8C42); }
+    .btn-primary:hover { background: linear-gradient(135deg, #FF5722, #FF7A1A); }
+    .project-tag { background: rgba(20, 184, 166, 0.1); border: 1px solid #14B8A6; }
+    .stat-box { background: linear-gradient(135deg, rgba(20, 184, 166, 0.1), rgba(6, 182, 212, 0.05)); border: 1px solid rgba(20, 184, 166, 0.3); }
+    .skill-badge { background: rgba(20, 184, 166, 0.15); border-left: 3px solid #14B8A6; }
+    .glow-effect { box-shadow: 0 0 20px rgba(20, 184, 166, 0.3); }
+    @keyframes fadeInUp { 
+      from { opacity: 0; transform: translateY(30px); } 
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in-up { animation: fadeInUp 0.6s ease-out; }
+    .underline-hover { position: relative; }
+    .underline-hover::after { 
+      content: ''; position: absolute; bottom: -5px; left: 0; width: 0; height: 2px; 
+      background: #14B8A6; transition: width 0.3s ease; 
+    }
+    .underline-hover:hover::after { width: 100%; }
+  </style>
+</head>
+<body class="bg-[#0F172A] text-white">
+
+  <!-- NAVIGATION -->
+  <nav class="fixed top-0 w-full z-50 bg-[#0F172A]/95 backdrop-blur-md border-b border-teal-500/20">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold gradient-text">JB</div>
+      <div class="hidden md:flex gap-8">
+        <a href="#about" class="underline-hover text-sm hover:text-teal-400 transition">About</a>
+        <a href="#cv" class="underline-hover text-sm hover:text-teal-400 transition">CV</a>
+        <a href="#projects" class="underline-hover text-sm hover:text-teal-400 transition">Projects</a>
+        <a href="#skills" class="underline-hover text-sm hover:text-teal-400 transition">Skills</a>
+        <a href="#contact" class="underline-hover text-sm hover:text-teal-400 transition">Contact</a>
+      </div>
+      <a href="#contact" class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm transition">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-6 py-20 w-full">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="fade-in-up">
+          <div class="mb-4">
+            <span class="text-teal-400 text-sm font-semibold">Welcome to my portfolio</span>
+          </div>
+          <h1 class="text-6xl md:text-7xl font-bold mb-4 leading-tight">
+            JUSTUS <span class="gradient-text">BENARD</span>
+          </h1>
+          <p class="text-2xl text-gray-300 mb-2">Urban & Regional Planner</p>
+          <p class="text-xl text-gray-400 mb-8">GIS Analyst | Data-Driven Urban Solutions</p>
+          
+          <p class="text-lg text-gray-300 max-w-lg mb-10 leading-relaxed">
+            Transforming cities through spatial analysis, network optimization, and evidence-based planning. Specialized in urban safety, transportation networks, and sustainable development across Kenya.
+          </p>
+
+          <!-- STATS -->
+          <div class="grid grid-cols-3 gap-4 mb-10 max-w-lg">
+            <div class="stat-box p-4 rounded-lg text-center">
+              <p class="text-3xl font-bold text-teal-400">4+</p>
+              <p class="text-sm text-gray-400">Major Projects</p>
+            </div>
+            <div class="stat-box p-4 rounded-lg text-center">
+              <p class="text-3xl font-bold text-teal-400">9</p>
+              <p class="text-sm text-gray-400">Network Analyses</p>
+            </div>
+            <div class="stat-box p-4 rounded-lg text-center">
+              <p class="text-3xl font-bold text-teal-400">2025</p>
+              <p class="text-sm text-gray-400">Active Since</p>
+            </div>
+          </div>
+
+          <!-- CTA BUTTONS -->
+          <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold transition hover:scale-105">
+              View Projects <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+            <a href="#contact" class="border-2 border-gray-500 text-gray-300 hover:border-teal-400 hover:text-teal-400 px-8 py-4 rounded-lg font-semibold transition">
+              Get In Touch
+            </a>
+          </div>
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="hidden md:flex justify-center fade-in-up">
+          <div class="relative">
+            <div class="absolute inset-0 bg-gradient-to-br from-teal-400 to-cyan-400 rounded-3xl blur-2xl opacity-20"></div>
+            <img src="profile.jpeg" alt="Justus Benard" class="w-96 h-96 object-cover rounded-3xl shadow-2xl border-4 border-teal-400 relative z-10">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-20 bg-gradient-to-b from-[#1E2937] to-[#0F172A]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          About <span class="gradient-text">Me</span>
+        </h2>
+        <p class="text-gray-400 text-lg max-w-2xl mx-auto">Transforming urban landscapes through geospatial intelligence and data-driven planning</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6 text-gray-300 leading-relaxed">
+          <p class="text-lg">
+            I am a <strong class="text-teal-400">motivated Urban and Regional Planner</strong> with hands-on experience in geospatial analysis, mapping, and urban research. Currently working with <strong class="text-teal-400">Ramani Geosystems' mapping team</strong>, contributing to high-quality spatial data collection and analysis for infrastructure and planning projects.
+          </p>
+          
+          <p class="text-lg">
+            My expertise lies in applying <strong class="text-teal-400">GIS and planning frameworks</strong> to address challenges related to urban and community settings. I'm passionate about leveraging <strong class="text-teal-400">data-driven approaches and community-centered solutions</strong> to support sustainable urban development and climate resilience in underserved areas.
+          </p>
+
+          <p class="text-lg">
+            With a Bachelor's degree in Urban & Regional Planning from <strong class="text-teal-400">Maseno University</strong> and professional experience at Nairobi County Government, I bring both academic rigor and practical field knowledge to urban planning challenges.
+          </p>
+
+          <div class="pt-6 space-y-3">
+            <div class="flex items-center gap-3">
+              <i class="fas fa-check text-teal-400 text-xl"></i>
+              <span>Urban & Regional Planning Strategy</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i class="fas fa-check text-teal-400 text-xl"></i>
+              <span>Geospatial Analysis & GIS Mapping</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i class="fas fa-check text-teal-400 text-xl"></i>
+              <span>Research & Data Analysis</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i class="fas fa-check text-teal-400 text-xl"></i>
+              <span>Design, Visualization & Critical Thinking</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i class="fas fa-check text-teal-400 text-xl"></i>
+              <span>Leadership in Planning Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TIMELINE -->
+        <div class="space-y-8">
+          <div class="border-l-4 border-teal-400 pl-6 pb-8">
+            <p class="text-teal-400 font-semibold text-lg">Aug 2025 – Apr 2026</p>
+            <p class="text-2xl font-bold mb-2">Mapping Assistant</p>
+            <p class="text-gray-400">Ramani Geosystems, Nairobi</p>
+            <p class="text-gray-300 mt-2">Working with a mapping team, contributing to creation of high-quality 2D and 3D spatial data for infrastructure and planning projects across East Africa.</p>
+          </div>
+
+          <div class="border-l-4 border-cyan-400 pl-6 pb-8">
+            <p class="text-cyan-400 font-semibold text-lg">2024</p>
+            <p class="text-2xl font-bold mb-2">Planning Attachee</p>
+            <p class="text-gray-400">Nairobi County Government (City Hall)</p>
+            <p class="text-gray-300 mt-2">Practical experience in Forward Planning, Development Control, and Outdoor Advertisement. Gained hands-on understanding of urban management and planning control processes.</p>
+          </div>
+
+          <div class="border-l-4 border-orange-400 pl-6">
+            <p class="text-orange-400 font-semibold text-lg">2021 – 2025</p>
+            <p class="text-2xl font-bold mb-2">Bachelor of Urban & Regional Planning</p>
+            <p class="text-gray-400">Maseno University</p>
+            <p class="text-gray-300 mt-2">Specialized in GIS, spatial analysis, and urban research. Completed major research projects in crime hotspot mapping, transportation networks, and site suitability analysis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV SECTION -->
+  <section id="cv" class="py-20 bg-[#1E2937]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          My <span class="gradient-text">CV</span>
+        </h2>
+        <p class="text-gray-400 text-lg max-w-2xl mx-auto">Download my complete resume and qualifications</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <!-- CV PREVIEW -->
+        <div class="flex justify-center">
+          <div class="relative">
+            <div class="absolute inset-0 bg-gradient-to-br from-teal-400 to-cyan-400 rounded-2xl blur-2xl opacity-20"></div>
+            <div class="bg-white rounded-2xl shadow-2xl overflow-hidden relative z-10 border-4 border-teal-400 transform hover:scale-105 transition">
+              <!-- CV Preview Image/Icon -->
+              <div class="bg-gradient-to-br from-red-600 to-red-700 p-8 text-white flex items-center justify-center h-96">
+                <div class="text-center">
+                  <i class="fas fa-file-pdf text-9xl mb-4 opacity-20"></i>
+                  <p class="text-2xl font-bold mt-4">CV</p>
+                  <p class="text-sm mt-2">Justus Benard</p>
+                  <p class="text-xs mt-1">Urban Planner & GIS Analyst</p>
+                </div>
+              </div>
+              <div class="bg-gray-50 p-6">
+                <p class="text-gray-700 font-semibold text-center">Resume (PDF)</p>
+                <p class="text-gray-500 text-center text-sm mt-1">2024 • Updated</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CV INFO & DOWNLOAD -->
+        <div class="space-y-8">
+          <div>
+            <h3 class="text-3xl font-bold mb-4">Download My Resume</h3>
+            <p class="text-gray-300 text-lg mb-6">
+              Get a detailed overview of my education, experience, skills, and professional qualifications as an Urban Planner and GIS Analyst.
+            </p>
+          </div>
+
+          <!-- CV HIGHLIGHTS -->
+          <div class="space-y-4 bg-[#0F172A] p-6 rounded-2xl border border-teal-900/50">
+            <h4 class="text-xl font-semibold text-teal-400 mb-4">CV Highlights:</h4>
+            
+            <div class="flex items-start gap-3">
+              <i class="fas fa-graduation-cap text-teal-400 text-xl mt-1 flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold">Education</p>
+                <p class="text-gray-400 text-sm">BSc Urban & Regional Planning, Maseno University (2021-2025)</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <i class="fas fa-briefcase text-cyan-400 text-xl mt-1 flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold">Current Role</p>
+                <p class="text-gray-400 text-sm">Mapping Assistant at Ramani Geosystems (Aug 2025 – Apr 2026)</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <i class="fas fa-map-location-dot text-orange-400 text-xl mt-1 flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold">Location</p>
+                <p class="text-gray-400 text-sm">Nairobi, Kenya</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <i class="fas fa-tools text-green-400 text-xl mt-1 flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold">Key Skills</p>
+                <p class="text-gray-400 text-sm">GIS Mapping • Spatial Analysis • Urban Planning • Network Analysis • Python</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <i class="fas fa-cogs text-purple-400 text-xl mt-1 flex-shrink-0"></i>
+              <div>
+                <p class="font-semibold">Tools & Software</p>
+                <p class="text-gray-400 text-sm">QGIS • ArcGIS Pro • AutoCAD • Google Earth Engine</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- DOWNLOAD BUTTON -->
+          <div class="flex gap-4 flex-col sm:flex-row">
+            <a href="CV.pdf" download="Justus-Benard-CV.pdf" class="btn-primary text-white px-10 py-4 rounded-xl font-semibold text-lg inline-flex items-center justify-center gap-2 hover:scale-105 transition flex-1">
+              <i class="fas fa-download"></i> Download CV (PDF)
+            </a>
+            <a href="CV.pdf" target="_blank" class="border-2 border-teal-400 text-teal-400 hover:bg-teal-400 hover:text-black px-10 py-4 rounded-xl font-semibold text-lg inline-flex items-center justify-center gap-2 transition flex-1">
+              <i class="fas fa-eye"></i> View CV
+            </a>
+          </div>
+
+          <!-- CV INFO -->
+          <div class="bg-blue-900/20 border border-blue-500/50 rounded-lg p-4">
+            <p class="text-sm text-gray-300">
+              <strong class="text-blue-300">💡 Tip:</strong> Download my CV to see the complete details of my education, experience, certifications, and professional references.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section id="projects" class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Featured <span class="gradient-text">Projects</span>
+        </h2>
+        <p class="text-gray-400 text-lg max-w-2xl mx-auto">Real-world applications of GIS, spatial analysis, and urban planning</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- PROJECT 1: KISUMU TRANSPORTATION -->
+        <div class="bg-[#1E2937] rounded-3xl overflow-hidden card-hover border border-teal-900/50 group">
+          <div class="h-64 bg-gradient-to-br from-teal-600 to-cyan-600 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+              <i class="fas fa-network-wired text-9xl text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></i>
+            </div>
+            <div class="relative z-10 text-center">
+              <i class="fas fa-project-diagram text-6xl text-white mb-2"></i>
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-2">Transportation Network Optimization</h3>
+            <p class="text-teal-400 font-semibold mb-4">Kisumu City | Advanced GIS Analysis</p>
+            <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+              Comprehensive network analysis of Kisumu's transportation infrastructure. Conducted 9 advanced analyses including Service Area Analysis, Minimum Spanning Tree, Closeness/Betweenness Centrality, Percolation Analysis, and Population-Weighted Accessibility.
+            </p>
+            <div class="space-y-3 mb-6">
+              <p class="text-sm text-gray-400"><strong class="text-teal-300">Key Finding:</strong> Only 40% of population within 25-min walking distance to hospitals</p>
+              <p class="text-sm text-gray-400"><strong class="text-teal-300">Impact:</strong> Critical gaps identified in Nyalenda and Manyatta informal settlements</p>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="project-tag px-3 py-1 rounded-full text-xs">ArcGIS Network Analyst</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Python (OSMnx, NetworkX)</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">GeoPandas</span>
+            </div>
+            <a href="https://canva.link/sqgv45hzo9tj59y" target="_blank" class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm inline-flex items-center gap-2 hover:scale-105 transition">
+              View Report <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 2: CRIME HOTSPOT MAPPING -->
+        <div class="bg-[#1E2937] rounded-3xl overflow-hidden card-hover border border-orange-900/50 group">
+          <div class="h-64 bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+              <i class="fas fa-fire text-9xl text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></i>
+            </div>
+            <div class="relative z-10 text-center">
+              <i class="fas fa-map-marked-alt text-6xl text-white"></i>
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-2">Urban Crime Hotspot Mapping</h3>
+            <p class="text-orange-400 font-semibold mb-4">Nairobi CBD | BSc Thesis Project</p>
+            <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+              Comprehensive GIS analysis of crime patterns in Nairobi's Central Business District. Created heat maps, identified high-risk hotspots, and proposed data-driven urban interventions.
+            </p>
+            <div class="space-y-3 mb-6">
+              <p class="text-sm text-gray-400"><strong class="text-orange-300">Analysis Type:</strong> Kernel Density Estimation & Crime Pattern Analysis</p>
+              <p class="text-sm text-gray-400"><strong class="text-orange-300">Recommendations:</strong> CCTV placement, street lighting, park-and-ride systems</p>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="project-tag px-3 py-1 rounded-full text-xs">ArcGIS Pro</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Spatial Statistics</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Heat Mapping</span>
+            </div>
+            <a href="https://canva.link/eb2d0nxv7jj66ye" target="_blank" class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm inline-flex items-center gap-2 hover:scale-105 transition">
+              View Analysis <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 3: SITE SUITABILITY ANALYSIS -->
+        <div class="bg-[#1E2937] rounded-3xl overflow-hidden card-hover border border-green-900/50 group">
+          <div class="h-64 bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+              <i class="fas fa-store text-9xl text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></i>
+            </div>
+            <div class="relative z-10 text-center">
+              <i class="fas fa-layer-group text-6xl text-white"></i>
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-2">Supermarket Site Suitability Analysis</h3>
+            <p class="text-green-400 font-semibold mb-4">Kisumu | Multi-Criteria Decision Analysis</p>
+            <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+              Weighted overlay analysis combining Population Density, Road Proximity, Land Use Classification, Existing Supermarkets, and Topography to identify optimal retail locations.
+            </p>
+            <div class="space-y-3 mb-6">
+              <p class="text-sm text-gray-400"><strong class="text-green-300">Methodology:</strong> Weighted Overlay with IDW Interpolation</p>
+              <p class="text-sm text-gray-400"><strong class="text-green-300">Criteria:</strong> 5 weighted layers with accessibility analysis</p>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Weighted Overlay</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Raster Analysis</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">IDW Interpolation</span>
+            </div>
+            <a href="https://canva.link/3owajzb61d0edik" target="_blank" class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm inline-flex items-center gap-2 hover:scale-105 transition">
+              View Analysis <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 4: FLOOD MAPPING & DISASTER -->
+        <div class="bg-[#1E2937] rounded-3xl overflow-hidden card-hover border border-blue-900/50 group">
+          <div class="h-64 bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+              <i class="fas fa-water text-9xl text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></i>
+            </div>
+            <div class="relative z-10 text-center">
+              <i class="fas fa-tint text-6xl text-white"></i>
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-2">Flood Risk Mapping & Disaster Planning</h3>
+            <p class="text-blue-400 font-semibold mb-4">Spatial Analysis | Risk Assessment</p>
+            <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+              Flood risk zone delineation using elevation data, hydrographic analysis, and vulnerability assessment. Identification of critical infrastructure and vulnerable populations in flood-prone areas.
+            </p>
+            <div class="space-y-3 mb-6">
+              <p class="text-sm text-gray-400"><strong class="text-blue-300">Data:</strong> DEM Analysis, River Proximity, Land Use</p>
+              <p class="text-sm text-gray-400"><strong class="text-blue-300">Output:</strong> Risk zones classification & evacuation planning</p>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Hydrographic Analysis</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Vulnerability Assessment</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Risk Mapping</span>
+            </div>
+            <a href="https://canva.link/5mjoa1ey6f999o5" target="_blank" class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm inline-flex items-center gap-2 hover:scale-105 transition">
+              View Report <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 5: MUNICIPAL PLANNING -->
+        <div class="bg-[#1E2937] rounded-3xl overflow-hidden card-hover border border-purple-900/50 group">
+          <div class="h-64 bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+              <i class="fas fa-city text-9xl text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></i>
+            </div>
+            <div class="relative z-10 text-center">
+              <i class="fas fa-cube text-6xl text-white"></i>
+            </div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-2">Awasi Municipality Development Plan</h3>
+            <p class="text-purple-400 font-semibold mb-4">Urban Studio Project | Strategic Planning</p>
+            <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+              Comprehensive Local Physical and Land Use Development Plan. Contributed to population analysis, housing studies, growth framework, infrastructure planning, and implementation strategy.
+            </p>
+            <div class="space-y-3 mb-6">
+              <p class="text-sm text-gray-400"><strong class="text-purple-300">Components:</strong> Demographics, Land Use Zoning, Infrastructure Proposals</p>
+              <p class="text-sm text-gray-400"><strong class="text-purple-300">Goal:</strong> Strategic upgrade to municipal status</p>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Urban Planning</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Land Use Analysis</span>
+              <span class="project-tag px-3 py-1 rounded-full text-xs">Policy Design</span>
+            </div>
+             <a href="https://canva.link/5mjoa1ey6f999o5" target="_blank" class="btn-primary text-white px-6 py-2 rounded-lg font-semibold text-sm inline-flex items-center gap-2 hover:scale-105 transition">
+              View Report <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+      </div>
+
+      <!-- VIEW ALL PROJECTS CTA -->
+      <div class="text-center mt-16">
+        <p class="text-gray-400 mb-6">View more projects on Canva</p>
+        <a href="https://canva.link/y89rpbm0w4k1nee" target="_blank" class="inline-flex items-center gap-2 btn-primary text-white px-10 py-4 rounded-xl font-semibold text-lg hover:scale-105 transition">
+          <i class="fab fa-canva"></i> View All Projects on Canva
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="py-20 bg-[#1E2937]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Technical <span class="gradient-text">Skills</span>
+        </h2>
+        <p class="text-gray-400 text-lg">Tools and expertise for geospatial excellence</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12">
+        <!-- GIS TOOLS -->
+        <div>
+          <h3 class="text-2xl font-bold mb-6 text-teal-400">GIS & Mapping</h3>
+          <div class="space-y-4">
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">ArcGIS Pro</span>
+                <span class="text-teal-400">Expert</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-teal-400 h-2 rounded-full" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">QGIS</span>
+                <span class="text-teal-400">Expert</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-teal-400 h-2 rounded-full" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">Network Analyst</span>
+                <span class="text-teal-400">Advanced</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-teal-400 h-2 rounded-full" style="width: 88%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">Google Earth Engine</span>
+                <span class="text-cyan-400">Advanced</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-cyan-400 h-2 rounded-full" style="width: 75%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">Remote Sensing</span>
+                <span class="text-cyan-400">Intermediate</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-cyan-400 h-2 rounded-full" style="width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROGRAMMING & ANALYSIS -->
+        <div>
+          <h3 class="text-2xl font-bold mb-6 text-cyan-400">Programming & Analysis</h3>
+          <div class="space-y-4">
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">Python (GeoPandas, OSMnx, NetworkX)</span>
+                <span class="text-cyan-400">Advanced</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-cyan-400 h-2 rounded-full" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">Spatial Statistics</span>
+                <span class="text-cyan-400">Advanced</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-cyan-400 h-2 rounded-full" style="width: 82%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">R & RStudio</span>
+                <span class="text-orange-400">Intermediate</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-orange-400 h-2 rounded-full" style="width: 70%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">AutoCAD</span>
+                <span class="text-orange-400">Intermediate</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-orange-400 h-2 rounded-full" style="width: 75%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-badge p-4 rounded-lg">
+              <div class="flex justify-between items-center mb-2">
+                <span class="font-semibold">SQL & Databases</span>
+                <span class="text-orange-400">Intermediate</span>
+              </div>
+              <div class="w-full bg-gray-700 rounded-full h-2">
+                <div class="bg-orange-400 h-2 rounded-full" style="width: 72%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPERTISE AREAS -->
+      <div class="mt-16 grid md:grid-cols-3 gap-6">
+        <div class="bg-[#0F172A] p-6 rounded-2xl border border-teal-900/50">
+          <i class="fas fa-city text-4xl text-teal-400 mb-4"></i>
+          <h4 class="text-xl font-bold mb-2">Urban Planning</h4>
+          <p class="text-gray-400">Master plan development, land use planning, zoning strategy</p>
+        </div>
+        <div class="bg-[#0F172A] p-6 rounded-2xl border border-cyan-900/50">
+          <i class="fas fa-project-diagram text-4xl text-cyan-400 mb-4"></i>
+          <h4 class="text-xl font-bold mb-2">Network Analysis</h4>
+          <p class="text-gray-400">Transportation optimization, accessibility analysis, resilience</p>
+        </div>
+        <div class="bg-[#0F172A] p-6 rounded-2xl border border-orange-900/50">
+          <i class="fas fa-chart-line text-4xl text-orange-400 mb-4"></i>
+          <h4 class="text-xl font-bold mb-2">Data Analysis</h4>
+          <p class="text-gray-400">Spatial statistics, site suitability, multi-criteria analysis</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+  <section class="py-20 bg-gradient-to-b from-[#0F172A] to-[#1E2937]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Certifications & <span class="gradient-text">Achievements</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-[#1E2937] border-l-4 border-teal-400 p-8 rounded-lg card-hover">
+          <div class="flex items-start justify-between mb-4">
+            <div>
+              <h3 class="text-xl font-bold">BSc Urban & Regional Planning</h3>
+              <p class="text-teal-400 font-semibold">University of Nairobi</p>
+            </div>
+            <i class="fas fa-graduation-cap text-3xl text-teal-400"></i>
+          </div>
+          <p class="text-gray-400 mb-4">Specialized in GIS, Spatial Analysis, and Urban Development</p>
+          <p class="text-sm text-gray-500">Thesis: Urban Crime Hotspot Mapping & Analysis</p>
+        </div>
+
+        <div class="bg-[#1E2937] border-l-4 border-cyan-400 p-8 rounded-lg card-hover">
+          <div class="flex items-start justify-between mb-4">
+            <div>
+              <h3 class="text-xl font-bold">GIS Specialist Training</h3>
+              <p class="text-cyan-400 font-semibold">Ramani Geosystems</p>
+            </div>
+            <i class="fas fa-certificate text-3xl text-cyan-400"></i>
+          </div>
+          <p class="text-gray-400 mb-4">Advanced spatial data production and quality assurance</p>
+          <p class="text-sm text-gray-500">2D/3D mapping, geospatial analysis, data validation</p>
+        </div>
+
+        <div class="bg-[#1E2937] border-l-4 border-orange-400 p-8 rounded-lg card-hover">
+          <div class="flex items-start justify-between mb-4">
+            <div>
+              <h3 class="text-xl font-bold">Nairobi County Planning Experience</h3>
+              <p class="text-orange-400 font-semibold">Professional Attachment</p>
+            </div>
+            <i class="fas fa-building text-3xl text-orange-400"></i>
+          </div>
+          <p class="text-gray-400 mb-4">Hands-on experience in development control and planning</p>
+          <p class="text-sm text-gray-500">Forward planning, site inspections, planning applications</p>
+        </div>
+
+        <div class="bg-[#1E2937] border-l-4 border-green-400 p-8 rounded-lg card-hover">
+          <div class="flex items-start justify-between mb-4">
+            <div>
+              <h3 class="text-xl font-bold">Network Analysis Proficiency</h3>
+              <p class="text-green-400 font-semibold">Advanced GIS Competency</p>
+            </div>
+            <i class="fas fa-network-wired text-3xl text-green-400"></i>
+          </div>
+          <p class="text-gray-400 mb-4">9+ advanced network analyses on real urban datasets</p>
+          <p class="text-sm text-gray-500">Service area, centrality, percolation, MST analyses</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA SECTION -->
+  <section id="contact" class="py-20">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="bg-gradient-to-br from-teal-900/30 to-cyan-900/30 border border-teal-500/50 rounded-3xl p-12 text-center">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Ready to <span class="gradient-text">Collaborate?</span>
+        </h2>
+        <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">
+          Whether you need GIS analysis, spatial planning, or have an exciting project in mind, I'd love to hear from you.
+        </p>
+
+        <div class="flex flex-col md:flex-row gap-4 justify-center mb-10">
+          <a href="mailto:justusbenerd0@gmail.com" class="btn-primary text-white px-10 py-4 rounded-xl font-semibold text-lg inline-flex items-center justify-center gap-2 hover:scale-105 transition">
+            <i class="fas fa-envelope"></i> Email Me
+          </a>
+          <a href="tel:+254745999833" class="border-2 border-teal-400 text-teal-400 hover:bg-teal-400 hover:text-black px-10 py-4 rounded-xl font-semibold text-lg inline-flex items-center justify-center gap-2 transition">
+            <i class="fas fa-phone"></i> Call Me
+          </a>
+        </div>
+
+        <div class="flex justify-center gap-6 text-2xl">
+          <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" class="text-gray-400 hover:text-teal-400 transition transform hover:scale-125">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://twitter.com/YOUR_TWITTER" target="_blank" class="text-gray-400 hover:text-teal-400 transition transform hover:scale-125">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.canva.com/YOUR_CANVA_PROFILE" target="_blank" class="text-gray-400 hover:text-teal-400 transition transform hover:scale-125">
+            <i class="fab fa-canva"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black border-t border-teal-500/30 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <div>
+          <h3 class="text-xl font-bold mb-4 gradient-text">Justus Benard</h3>
+          <p class="text-gray-400">Urban Planner & GIS Analyst specializing in spatial solutions for East African cities.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li><a href="#about" class="hover:text-teal-400 transition">About</a></li>
+            <li><a href="#cv" class="hover:text-teal-400 transition">CV</a></li>
+            <li><a href="#projects" class="hover:text-teal-400 transition">Projects</a></li>
+            <li><a href="#skills" class="hover:text-teal-400 transition">Skills</a></li>
+            <li><a href="#contact" class="hover:text-teal-400 transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Get In Touch</h4>
+          <p class="text-gray-400 mb-2">📧 justusbenerd0@gmail.com</p>
+          <p class="text-gray-400">📱 +254 745 999 833</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+        <p>© 2026 Justus Benard. All rights reserved. | Based in Nairobi, Kenya</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <button id="scrollTop" class="fixed bottom-8 right-8 bg-teal-500 hover:bg-teal-600 text-white rounded-full w-12 h-12 flex items-center justify-center shadow-lg opacity-0 invisible transition-all duration-300 z-40">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    // Scroll to top functionality
+    const scrollTop = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 500) {
+        scrollTop.classList.remove('opacity-0', 'invisible');
+      } else {
+        scrollTop.classList.add('opacity-0', 'invisible');
+      }
+    });
+    scrollTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+</html>
